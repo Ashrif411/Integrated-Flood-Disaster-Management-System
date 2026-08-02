@@ -26,33 +26,7 @@ This repository accompanies our research on an integrated flood disaster managem
 
 # Framework Overview
 
-![Framework](assets/framework-overview.png)
-
-
-Pre-flood & Post-flood Satellite Images
-                │
-                ▼
-        SegFormer-B3
-                │
-                ▼
-   Flood Segmentation Maps
-                │
-      ┌─────────┴─────────┐
-      ▼                   ▼
-Economic Damage      Flood Extent Map
- Quantification             │
-                            ▼
-                  UAV Flight Planning
-                            │
-                            ▼
-                    UAV Image Capture
-                            │
-                            ▼
-                        RT-DETR
-                            │
-                            ▼
-                 Flood Victim Detection
-
+![Framework](graphicalAbstract.pdf)
 
 
 ---
