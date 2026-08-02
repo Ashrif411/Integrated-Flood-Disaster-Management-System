@@ -61,9 +61,12 @@ Economic Damage      Flood Extent Map
 
 1. Developed a transformer-based flood segmentation framework using **SegFormer-B3** for accurate land-cover segmentation from pre- and post-flood satellite imagery.
 2. Proposed an economic damage estimation pipeline by comparing segmented satellite images to quantify class-wise flood-induced losses.
-3. Integrated **RT-DETR** for UAV-based flood victim detection and combined satellite-derived flood maps with UAV search planning for efficient disaster response. :contentReference[oaicite:3]{index=3}
+3. Integrated **RT-DETR** for UAV-based flood victim detection and combined satellite-derived flood maps with UAV search planning for efficient disaster response. 
 
 ---
+<!-- 
+ 
+
 
 # Repository Structure
 
@@ -182,6 +185,8 @@ Victim localization
 ```
 
 ---
+
+-->
 
 # Datasets
 
