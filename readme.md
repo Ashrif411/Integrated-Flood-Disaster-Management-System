@@ -20,7 +20,7 @@ Department of Electrical and Computer Engineering, North South University, Dhaka
 
 # Abstract
 
-This repository accompanies our research on an integrated flood disaster management framework that combines satellite-based flood segmentation, economic damage quantification, and UAV-based flood victim detection. The framework employs SegFormer-B3 for semantic segmentation of pre- and post-flood satellite imagery to estimate flood-induced economic damage and RT-DETR for real-time victim detection from UAV images. By integrating these components, the system guides UAV deployment using satellite-derived flood maps, enabling faster and more efficient disaster response and supporting data-driven decision making.
+This repository accompanies our research on an integrated flood disaster management framework that combines satellite-based flood segmentation, economic damage quantification, and UAV-based flood victim detection. The framework employs SegFormer-B3 for semantic segmentation of pre- and post-flood satellite imagery to estimate flood-induced economic damage and RT-DETR for real-time victim detection from UAV images. By integrating these components, the system guides UAV deployment using satellite-derived flood maps, enabling faster and more efficient disaster response and supporting data-driven decision-making.
 
 ---
 
