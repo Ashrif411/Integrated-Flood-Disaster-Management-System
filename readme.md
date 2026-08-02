@@ -26,7 +26,7 @@ This repository accompanies our research on an integrated flood disaster managem
 
 # Framework Overview
 
-![Framework](graphicalAbstract.pdf)
+![Framework](graphicalAbstract-1.png)
 
 
 ---
